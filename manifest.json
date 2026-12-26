@@ -1,0 +1,1 @@
+{"name": "雪球帳本", "short_name": "雪球帳本", "start_url": "./", "display": "standalone", "background_color": "#f7f9fc", "theme_color": "#ffffff", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
